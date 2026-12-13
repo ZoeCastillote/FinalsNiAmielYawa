@@ -1,10 +1,9 @@
 # Web-Based Library Management System (PHP + MySQL)
 
 ## Setup with XAMPP
-1. Extract the zip and copy the `library` folder into `C:\xampp\htdocs\`.
-2. Open the XAMPP Control Panel and start **Apache** and **MySQL**.
-3. Go to http://localhost/phpmyadmin, open the **Import** tab, choose `library/database.sql`, then click Import.
-4. Open http://localhost/library/
+1. Open the XAMPP Control Panel and start **Apache** and **MySQL**.
+2. Go to http://localhost/phpmyadmin, open the **Import** tab, choose `library/database.sql`, then click Import.
+3. Open http://localhost/FinalsNiAmielYawa/
 
 If your MySQL root account has a password, put it in `config.php`. Requires PHP 8.1 or newer.
 
